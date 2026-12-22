@@ -8,7 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0000-8143-2427"
 repository-code: "https://github.com/machiyuan03/multi_medqa_datasets_slm_benchmark"
 url: "https://github.com/machiyuan03/multi_medqa_datasets_slm_benchmark"
-license: Apache-2.0
+license-url: "https://github.com/machiyuan03/multi_medqa_datasets_slm_benchmark/blob/main/LICENSE"
 version: "1.0.0"
 date-released: "2026-05-28"
 keywords:
@@ -27,4 +27,4 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0000-8143-2427"
   repository-code: "https://github.com/machiyuan03/multi_medqa_datasets_slm_benchmark"
   date-released: "2026-05-28"
-  license: Apache-2.0
+  license-url: "https://github.com/machiyuan03/multi_medqa_datasets_slm_benchmark/blob/main/LICENSE"

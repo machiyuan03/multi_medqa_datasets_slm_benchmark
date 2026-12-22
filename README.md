@@ -52,7 +52,7 @@ The table below reports final strict-format accuracy. An empty cell means that n
 ├── CITATION.cff                 # Machine-readable citation metadata
 ├── figures/                     # Publication-style result visualizations
 ├── infer.py                     # Unified full-precision inference script
-├── LICENSE                      # Apache-2.0 license for repository code
+├── LICENSE                      # MITNC-1.0 license for repository code
 ├── THIRD_PARTY.md               # Upstream dataset/model source notes
 └── eva.py                       # Strict evaluator with optional diagnostic mode
 ```
@@ -169,12 +169,12 @@ If you use this benchmark, cite this repository and the original dataset and mod
   title = {Multi-MedQA SLM Benchmark},
   year = {2026},
   url = {https://github.com/machiyuan03/multi_medqa_datasets_slm_benchmark},
-  license = {Apache-2.0}
+  license = {MITNC-1.0}
 }
 ```
 
 ## License
 
-The repository code and configuration files are released under the Apache License 2.0. See `LICENSE`.
+The original code and configuration files are available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
 
 Datasets and model weights are not redistributed and remain governed by their original licenses and access terms.
