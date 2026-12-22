@@ -1,5 +1,7 @@
 # Multi-MedQA SLM Benchmark
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 A reproducible benchmark suite for evaluating small language models on medical multiple-choice question answering across multilingual, regional, and specialty-focused datasets.
 
 This repository contains a unified inference and evaluation pipeline, model and dataset configuration files, and a public summary of the final benchmark results. The benchmark is designed around fairness: within each dataset column, all models are evaluated on the same canonical test set, with the same prompt semantics, answer mapping, decoding settings, and parser.
